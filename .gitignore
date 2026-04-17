@@ -8,7 +8,7 @@ backend/.env
 node_modules/
 .next/
 out/
-frontend/.env.local
+frontend/.env
 
 # OS
 .DS_Store
@@ -16,3 +16,4 @@ Thumbs.db
 
 # Logs
 *.log
+ docs/PROJECT_GUIDE.md

@@ -46,7 +46,7 @@ export default function HomePage() {
             </p>
           </div>
           <a
-            href="https://github.com"
+            href="https://github.com/Riteshkrdivedi/SonixpresssAI"
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-2 rounded-control border border-white/15 bg-white/5 px-3 py-2 text-sm text-white/80 hover:bg-white/10"
